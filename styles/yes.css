@@ -1,0 +1,122 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ENABLE SCROLL */
+html,
+body {
+    height: 100%;
+    overflow-y: auto;
+}
+
+/* BACKGROUND */
+body {
+    background: linear-gradient(180deg, #2b0036, #ff4d6d);
+}
+
+/* EACH SCREEN */
+.scene {
+    height: 100vh;
+    /* one full screen */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+/* FIRST SCREEN */
+.first h1 {
+    font-size: 72px;
+}
+
+.hint {
+    margin-top: 20px;
+    opacity: 0.8;
+    font-size: 18px;
+}
+
+/* TEXT SCENES */
+.text {
+    font-size: 32px;
+    max-width: 700px;
+}
+
+/* IMAGE SCENE */
+img {
+    width: 320px;
+    border-radius: 12px;
+}
+
+
+/* Fireworks canvas overlay */
+#fireworks {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    pointer-events: none;
+    /* VERY IMPORTANT */
+    z-index: 5;
+}
+
+/* Enable scroll snap */
+html {
+    scroll-snap-type: y mandatory;
+}
+
+.scene {
+    scroll-snap-align: start;
+}
+
+
+/* Fade-in animation */
+.scene {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 1s ease;
+}
+
+.scene.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+}
+
+.modal-content {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    width: 300px;
+}
+
+.modal-content input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+.modal-content button {
+    background: #ff2f68;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}

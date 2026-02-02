@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>YAY 💖</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <style>
+        body {
+            background: pink;
+            overflow: hidden;
+        }
+
+        .celebrate {
+            text-align: center;
+            color: #ff2f68;
+            animation: fadeIn 1.5s ease;
+        }
+
+        h1 {
+            font-size: 60px;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 22px;
+            margin: 15px 0;
+        }
+
+        img {
+            width: 280px;
+            margin: 20px 0;
+        }
+
+        /* Floating hearts */
+        .heart {
+            position: absolute;
+            font-size: 20px;
+            animation: float 6s infinite;
+            color: #ff2f68;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(100vh);
+                opacity: 1;
+            }
+
+            100% {
+                transform: translateY(-10vh);
+                opacity: 0;
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="celebrate">
+        <h1>YAY! 🎆</h1>
+        <p>I knew you would say YES 💖</p>
+
+        <img src="assets/photo1.jpg" alt="Couple Hugging">
+
+        <p>You have made me the happiest ❤️</p>
+    </div>
+
+    <!-- Hearts -->
+    <script>
+        for (let i = 0; i < 30; i++) {
+            const heart = document.createElement("div");
+            heart.className = "heart";
+            heart.innerText = "❤️";
+            heart.style.left = Math.random() * 100 + "vw";
+            heart.style.animationDelay = Math.random() * 5 + "s";
+            document.body.appendChild(heart);
+        }
+    </script>
+
+</body>
+
+</html>

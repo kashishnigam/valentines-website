@@ -1,0 +1,17 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+
+# VS Code settings
+.vscode/
+
+# Node / Python leftovers
+node_modules/
+venv/
+blog-venv/
+
+# Logs
+*.log
